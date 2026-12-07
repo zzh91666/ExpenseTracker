@@ -1,0 +1,11 @@
+# Visual Studio 编译产物与本地配置
+x64/
+Debug/
+Release/
+.vs/
+*.user
+*.suo
+*.pdb
+*.obj
+*.ilk
+*.exe
