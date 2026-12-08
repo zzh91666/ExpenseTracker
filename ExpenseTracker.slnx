@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ExpenseTracker.vcxproj" />
+  <Project Path="ExpenseTracker.vcxproj" Id="94bfb064-9a0b-4c68-80c4-533c1cb70fbb" />
 </Solution>
